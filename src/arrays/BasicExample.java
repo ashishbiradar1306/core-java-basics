@@ -8,5 +8,4 @@ public class BasicExample {
             System.out.print(arr[i]+" ");
         }
     }
-
 }

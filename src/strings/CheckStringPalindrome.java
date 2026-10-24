@@ -15,5 +15,4 @@ public class CheckStringPalindrome {
                 System.out.print("String is not palindrome");
             }
         }
-
     }

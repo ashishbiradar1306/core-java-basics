@@ -8,13 +8,13 @@ public class ImmutableClass {
         System.out.println("Course from Original  " + course);
 
        Course course3 = ashish.getCourse();
-        System.out.println("ashis oject   "  + ashish  );
+        System.out.println("ashish object   "  + ashish  );
 
         System.out.println("Course from Ashish  " + course3);
 
         course3.courseName = "Java";
         System.out.println("Course from Ashish  " + course3);
-        System.out.println("ashis oject   "  + ashish  );
+        System.out.println("ashish oject   "  + ashish  );
 
     }
 }

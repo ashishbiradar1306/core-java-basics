@@ -2,9 +2,9 @@ package arrays;
 
 public class ArrayBasics {
     public static void main(String[]arg){
-        // 1 : Declaration - int [] arr;
-        // 2 : Initialization -  arr = new int [5];
-        // 3 : Declaration and Initialization - int [] arr = {1,2,3,4,5}
+        // 1 : Declaration : int [] arr;
+        // 2 : Initialization :  arr = new int [5];
+        // 3 : Declaration and Initialization : int [] arr = {1,2,3,4,5}
 
         int [] arr = {50,20,15,25,10}; // Initialization
 
