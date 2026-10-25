@@ -4,7 +4,7 @@ package strings;
 
 public class CheckStringPalindrome {
     public static void main(String []args){
-        String str = "Madam";
+        String str = "Nitin";
         String reverse = "";
         for (int i = str.length() - 1; i >= 0; i--) {
             reverse = reverse + str.charAt(i);

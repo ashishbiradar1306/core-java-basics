@@ -5,6 +5,6 @@ public class AccessFirstAndLastCharacter {
     public static void main(String[] args) {
         String str = "Java Programming";
         System.out.println("First index character :" + str.charAt(0));
-        System.out.print("Last index character :" + str.charAt(15));
+        System.out.print("Last index character :" + str.charAt(str.length()-1));
     }
 }
