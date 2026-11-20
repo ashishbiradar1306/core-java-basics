@@ -7,7 +7,9 @@ public abstract class BankAccountSystem {
     BankAccountSystem(long accountNumber,double balance,String name){
         this.accountNumber=accountNumber;
         this.balance=balance;
+        this.name=name;
     }
+
     abstract void calculateInterest();
 
     void deposit(double amount)
