@@ -7,5 +7,6 @@ public class ArrayListWithDuplicates {
     public static void main(String[]args){
         ArrayList<Integer> arr = new ArrayList<>(Arrays.asList(10,20,30,40,50,10));
         System.out.println(arr);
+
     }
 }
