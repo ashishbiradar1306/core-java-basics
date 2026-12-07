@@ -7,10 +7,10 @@ import java.util.Iterator;
 public class IterateOverArrayList {
     public static void main(String[]args){
         ArrayList<String> str = new ArrayList<String>(Arrays.asList("Ashish","Ashutosh","Ujwal","Laxman"));
-        Iterator<String> itrator = str.iterator();
+        Iterator<String> iterator = str.iterator();
 
-        while(itrator.hasNext()){
-            System.out.print(itrator.next().toUpperCase()+" ");
+        while(iterator.hasNext()){
+            System.out.print(iterator.next().toUpperCase()+" ");
         }
         System.out.println();
     }
