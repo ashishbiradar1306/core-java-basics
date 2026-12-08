@@ -9,3 +9,4 @@ public class CheckElementExists {
         System.out.println(arr.contains(20));
     }
 }
+

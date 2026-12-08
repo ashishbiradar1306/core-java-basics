@@ -13,3 +13,4 @@ public class ArrayListNullHandling {
         System.out.println(arr);
     }
 }
+

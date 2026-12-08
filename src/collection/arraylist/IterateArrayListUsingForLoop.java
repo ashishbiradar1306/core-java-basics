@@ -10,5 +10,5 @@ public class IterateArrayListUsingForLoop {
             System.out.print(arr.get(i)+" ");
         }
     }
-
 }
+

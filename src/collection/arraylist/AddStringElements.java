@@ -12,3 +12,4 @@ public class AddStringElements {
         System.out.println(arr1);
     }
 }
+

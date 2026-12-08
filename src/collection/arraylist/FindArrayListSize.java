@@ -9,3 +9,4 @@ public class FindArrayListSize {
         System.out.println(arr.size());
     }
 }
+
