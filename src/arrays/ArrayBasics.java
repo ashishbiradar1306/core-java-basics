@@ -26,7 +26,6 @@ public class ArrayBasics {
         int [] arr2 = new int[] {50,20,5,2,5,545,85,545};
         System.out.println(arr2.length);
 
-
     }
 
     public static class FindCommonElements {
@@ -43,3 +42,4 @@ public class ArrayBasics {
             }
         }
 }
+

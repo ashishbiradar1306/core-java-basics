@@ -1,4 +1,3 @@
-
 package strings;
 
 public class CheckStringContainsOnlyDigits {
@@ -23,3 +22,4 @@ public class CheckStringContainsOnlyDigits {
         }
     }
 }
+
