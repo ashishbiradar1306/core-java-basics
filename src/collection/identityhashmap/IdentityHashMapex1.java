@@ -1,28 +1,53 @@
+package collection.identityhashmap;
 import java.util.HashMap;
 import java.util.IdentityHashMap;
-public class IdentityHashMapEx1 {
-    public static void main(String[] args)
-    {
-// Create a HashMap.	
-        HashMap<String, String> hmap = new HashMap<>();
 
-        String s1 = new String("R");
-        String s2 = new String("R");
+class IdentityHashMapex1{
+    public static void main(String[]args){
+        String s1 = new String("Red");
+        String s2 = new String("Red");
 
-// Adding entries in HashMap.
-        hmap.put(s1, "Red");
-        hmap.put(s2, "Red");
+        HashMap<String,String> hmap = new HashMap<>();
 
-        System.out.println("Keys present in HashMap hmap: " +hmap.keySet());
-        System.out.println("Values present in HashMap hmap: " +hmap.values());
+        hmap.put(s1,"Red");
+        hmap.put(s2,"Red");
 
-// Create a IdentityHashMap object.
-        IdentityHashMap<String, String> ihmap = new IdentityHashMap<>();
-        ihmap.put(s1, "Red");
-        ihmap.put(s2, "Red");
+        System.out.println("Keys present in hash map :"+hmap.keySet());
+        System.out.println("Values present in hash map:"+hmap.values());
 
-        System.out.println("\n");
-        System.out.println("Keys present in IdentityHashMap: " +ihmap.keySet());
-        System.out.println("Values present in IdentityHashMap: " +ihmap.values());
+        IdentityHashMap<String,String> imap = new IdentityHashMap<>();
+
+        imap.put(s1,"Red");
+        imap.put(s2,"Red");
+
+        System.out.println("Keys present in identity hash map:"+imap.keySet());
+        System.out.println("Values present in identity hash map:"+imap.values());
+
     }
 }
+
+/*
+In HashMap:
+
+To store an entry, HashMap uses the hashCode()
+and equals() methods to compare keys.
+
+If two different key objects have the same hashCode()
+and are equal according to equals(), HashMap does
+not store both keys.
+
+It retains the existing key and updates its value.
+*/
+
+/*
+In IdentityHashMap:
+
+To store an entry, IdentityHashMap compares keys
+based on their references using the == operator.
+
+If two keys have different references, it stores
+both keys, even if their content is the same.
+
+If both keys have the same reference, it updates
+the existing value.
+*/
