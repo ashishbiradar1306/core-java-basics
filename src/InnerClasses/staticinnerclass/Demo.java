@@ -1,4 +1,4 @@
-package InnerClasses.StaticInnerClass;
+package InnerClasses.staticinnerclass;
 
 
 // Creating static inner class
@@ -16,7 +16,7 @@ class Outer {
     int y;
     static int x=5;
 
-    // The stati inner class can extends the class and implements the interfaces
+    // The static inner class can extends the class and implements the interfaces
     static class Inner extends Demo{
 
         // We can also use the access modifiers
@@ -40,6 +40,18 @@ class Outer {
     void fun1(Outer outer){
         System.out.println(outer.y);
     }
+    }
+
+    class BankAccount{
+        private static class InterestCalculator{
+            static double calculateYearly(double principle, double rate){
+                return principle * rate;
+            }
+
+           static double computeInterest(double principle){
+                return InterestCalculator.calculateYearly(principle,0.09);
+           }
+        }
     }
 }
 
